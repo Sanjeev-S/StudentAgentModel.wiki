@@ -1,9 +1,3 @@
-
-# StudentAgentModel
-
-Agent Model for university campus students
-
-
 ## Rough Idea of Class structure
 
 ### 4 Identities 
